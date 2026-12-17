@@ -1,5 +1,4 @@
 import { shop } from '../data/projects';
-import { PointGrid } from './PointGrid';
 import { ProjectHeader } from './ProjectHeader';
 
 export function ShoppingWebsite() {
@@ -15,10 +14,6 @@ export function ShoppingWebsite() {
             </li>
           ))}
         </ol>
-        <PointGrid points={shop.work} />
-        <p className="stack">
-          <b>Built with</b> {shop.builtWith}
-        </p>
       </div>
     </section>
   );

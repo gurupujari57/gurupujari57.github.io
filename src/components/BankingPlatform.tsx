@@ -15,27 +15,8 @@ export function BankingPlatform() {
             </p>
           ))}
         </div>
-        <div className="feature">
-          <h3>Payment processing</h3>
-          <p>I built and enhanced the flows that carry a payment through each stage.</p>
-        </div>
-        <ol className="flow four" aria-label="Stages of a payment">
-          {banking.paymentStages.map(({ title, text }) => (
-            <li key={title}>
-              <strong>{title}</strong>
-              {text}
-            </li>
-          ))}
-        </ol>
-        <div className="feature">
-          <h3>What I built</h3>
-        </div>
+        <h3 className="subhead">What I built</h3>
         <PointGrid points={banking.work} />
-        <p className="stack">
-          <b>Built with</b> {banking.builtWith}
-          <br />
-          <b>Tested and deployed with</b> {banking.testedWith}
-        </p>
       </div>
     </section>
   );

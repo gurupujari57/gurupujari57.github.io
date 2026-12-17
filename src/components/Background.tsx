@@ -2,7 +2,7 @@ import { background } from '../data/background';
 
 export function Background() {
   return (
-    <section id="experience">
+    <section className="band" id="experience">
       <div className="wrap">
         <h2>Experience and education</h2>
         {background.map(({ heading, entries }) => (

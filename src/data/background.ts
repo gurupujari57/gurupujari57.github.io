@@ -11,7 +11,7 @@ export const background: { heading: string; entries: Entry[] }[] = [
       {
         title: 'Software Engineer (Java), Siddhatech Software Service Ltd.',
         when: 'Jul 2023 – present',
-        text: 'Microservices, APIs, payments and performance work for a banking platform, in an Agile/Scrum team.',
+        text: 'Backend development for a banking platform, from API design to deployment, in an Agile/Scrum team.',
       },
     ],
   },

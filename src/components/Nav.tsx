@@ -2,7 +2,7 @@ import type { MouseEvent } from 'react';
 import { profile } from '../data/profile';
 import { useTheme } from './useTheme';
 
-const links = ['Projects', 'Experience', 'Skills', 'Contact'];
+const links = ['Projects', 'DevOps', 'Experience', 'Skills', 'Contact'];
 
 /** Scrolls to the top and drops any #section from the address, without reloading. */
 function goToTop(event: MouseEvent) {

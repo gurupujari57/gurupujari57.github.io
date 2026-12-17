@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Background } from './components/Background';
 import { Contact } from './components/Contact';
+import { DevOps } from './components/DevOps';
 import { Hero } from './components/Hero';
 import { BankingPlatform } from './components/BankingPlatform';
 import { Nav } from './components/Nav';
@@ -25,6 +26,7 @@ export function App() {
         <Hero />
         <BankingPlatform />
         <ShoppingWebsite />
+        <DevOps />
         <Background />
         <Skills />
         <Contact />

@@ -20,7 +20,8 @@ export const skills: { group: string; items: string }[] = [
   { group: 'Databases', items: 'MySQL, PostgreSQL, Oracle, MSSQL, MongoDB, Redis' },
   {
     group: 'Cloud and DevOps',
-    items: 'AWS (EC2, S3, RDS, CloudWatch), Docker, Kubernetes, Red Hat OpenShift, Jenkins, Bitbucket',
+    items:
+      'AWS (EC2, S3, RDS, CloudWatch), Docker, Kubernetes, Red Hat OpenShift, Jenkins, CI/CD pipelines, Bitbucket',
   },
   {
     group: 'Testing and tools',

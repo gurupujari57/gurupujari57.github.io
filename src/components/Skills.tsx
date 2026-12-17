@@ -2,7 +2,7 @@ import { skills } from '../data/skills';
 
 export function Skills() {
   return (
-    <section className="band" id="skills">
+    <section id="skills">
       <div className="wrap">
         <h2>Skills</h2>
         <dl className="skills">
