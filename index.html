@@ -67,8 +67,6 @@ h1{font-size:clamp(3rem,7.4vw,5.9rem);line-height:1}
 .btn:hover{border-color:var(--accent);color:var(--accent)}
 .btn.solid{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
 .btn.solid:hover{background:var(--head);border-color:var(--head);color:var(--bg)}
-.photo{width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:linear-gradient(#e6f1ff,#8fbdf2)}
-.photo img{display:block;width:100%;height:100%;transform:scale(1.015)}
 
 /* lead projects */
 .lead-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.25rem clamp(2rem,5vw,4.5rem);align-items:start}
@@ -103,10 +101,6 @@ h1{font-size:clamp(3rem,7.4vw,5.9rem);line-height:1}
 .contact p{font-size:1.15rem}
 footer{padding-block:1.75rem;font-size:1rem}
 
-@media(prefers-reduced-motion:no-preference){
-  .orbit{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
-  @keyframes rise{from{transform:translateY(1.5rem)}}
-}
 @media(max-width:860px){
   .lead-head,.demo,.group{grid-template-columns:minmax(0,1fr)}
   .work{grid-template-columns:1fr 1fr}
@@ -117,7 +111,6 @@ footer{padding-block:1.75rem;font-size:1rem}
 }
 @media(max-width:640px){
   .hero .wrap{grid-template-columns:minmax(0,1fr)}
-  .orbit{max-width:19rem;justify-self:start}
   .nav .wrap{flex-wrap:wrap;padding-block:.5rem .3rem}
   .nav ul{order:3;width:100%;justify-content:space-between;gap:.5rem}
   html{scroll-padding-top:7rem}
@@ -133,23 +126,13 @@ footer{padding-block:1.75rem;font-size:1rem}
 .feature>p{max-width:44rem}
 .feature+.work{margin-top:1.25rem}
 
-/* hero: dot grid and tools in orbit */
+/* hero: dot grid */
 .hero{position:relative;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(var(--line) 1.2px,transparent 1.4px) 0 0/26px 26px;-webkit-mask:linear-gradient(90deg,transparent 35%,#000 75%);mask:linear-gradient(90deg,transparent 35%,#000 75%)}
-.orbit{position:relative;justify-self:center;width:100%;max-width:29rem;padding:15%}
-.orbit .ring{position:absolute;inset:4%;width:92%;height:92%;overflow:visible}
-.orbit .ring circle{fill:none;stroke:var(--accent);stroke-width:.5}
-.orbit li{position:absolute;transform:translate(-50%,-50%);background:var(--raise);border:1.5px solid var(--accent);color:var(--head);font-weight:600;font-size:1rem;line-height:1;padding:.55rem .85rem;border-radius:999px;white-space:nowrap}
-@media(prefers-reduced-motion:no-preference){
-  .orbit .ring .spin{transform-origin:50px 50px;animation:spin 60s linear infinite}
-  @keyframes spin{to{transform:rotate(1turn)}}
-}
-@media(max-width:860px){.orbit li{font-size:.9rem;padding:.45rem .65rem}}
 @media(max-width:640px){.hero::before{-webkit-mask:linear-gradient(transparent 45%,#000);mask:linear-gradient(transparent 45%,#000)}}
 @media(min-width:641px){.work.two{grid-template-columns:1fr 1fr}}
 #projects .flow{margin-top:2rem}
 
-.photo.mono{display:grid;place-items:center;font:700 clamp(4rem,9vw,7.5rem)/1 "Funnel Display",sans-serif;letter-spacing:-.04em;color:#07101f}
 .flow.four{grid-template-columns:repeat(4,1fr)}
 .results{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem clamp(1.75rem,4vw,3.25rem);margin-top:2.75rem}
 .results b{display:block;font:600 clamp(1.5rem,2.6vw,2rem)/1.2 "Funnel Display",sans-serif;color:var(--accent)}
@@ -160,6 +143,10 @@ footer{padding-block:1.75rem;font-size:1rem}
 #shop .work{margin-top:2.75rem}
 @media(max-width:860px){.flow.four{grid-template-columns:1fr}.layers{grid-template-columns:1fr;gap:1.75rem}.layers li+li::before{right:auto;left:2rem;top:-1.75rem;width:0;height:1.75rem;border:0;border-left:2px dashed var(--accent)}}
 @media(max-width:640px){.results{grid-template-columns:1fr}}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.hero h1{font-size:clamp(3rem,9.2vw,8.2rem)}
+.hero .title{font-size:clamp(1.4rem,3vw,2.4rem)}
+.hero .lede{max-width:42rem}
   </style>
   <script>try { if (localStorage.theme === 'light') document.documentElement.dataset.theme = 'light' } catch {}</script>
 </head>
@@ -194,19 +181,6 @@ footer{padding-block:1.75rem;font-size:1rem}
         <a class="btn" href="https://github.com/gurupujari57">GitHub</a>
         <a class="btn" href="https://www.linkedin.com/in/guruprasad-pujari-922bba234">LinkedIn</a>
       </div>
-    </div>
-    <div class="orbit">
-      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" opacity=".35"/><circle class="spin" cx="50" cy="50" r="43.5" stroke-dasharray="1 4"/></svg>
-      <!-- To use a photo: upload photo.jpg (square), then replace the next line with
-      <div class="photo"><img src="photo.jpg" alt="Portrait of Guruprasad Pujari"></div> -->
-      <div class="photo mono" aria-hidden="true">GP</div>
-      <ul aria-label="Main tools">
-        <li style="left:21%;top:13%">Java</li>
-        <li style="left:83%;top:18%">Spring Boot</li>
-        <li style="left:93%;top:63%">Kafka</li>
-        <li style="left:8%;top:66%">Quarkus</li>
-        <li style="left:54%;top:96%">React</li>
-      </ul>
     </div>
   </div>
 </section>
